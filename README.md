@@ -296,6 +296,3 @@ Extracts and returns the raw transcript segments for a YouTube URL.
 
 ---
 
-## License
-
-This project is intended for educational and personal use. Add a `LICENSE` file if you plan to distribute it under a specific open-source license.
