@@ -1,0 +1,1 @@
+{"version":3,"file":"requestLogger.js","sources":["../../../src/middleware/requestLogger.ts"],"names":[],"mappings":";;AAEA,MAAM,aAAa,GAAG,CAClB,GAAY,EACZ,GAAa,EACb,IAAkB,EACd,EAAE;IACN,OAAO,CAAC,GAAG,CACP,IAAI,IAAI,IAAI,EAAE,CAAC,WAAW,EAAE,KAAK,GAAG,CAAC,MAAM,IAAI,GAAG,CAAC,WAAW,EAAE,CACnE,CAAC;IAEF,IAAI,EAAE,CAAC;AACX,CAAC,CAAC;kBAEa,aAAa"}

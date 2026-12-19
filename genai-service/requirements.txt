@@ -1,0 +1,10 @@
+langchain-core
+langchain-text-splitters
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+python-dotenv
+langchain-chroma
+chromadb
+fastapi
+uvicorn
